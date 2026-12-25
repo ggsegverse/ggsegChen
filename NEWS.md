@@ -1,4 +1,4 @@
-# ggsegChen 1.0.3
+# ggsegChen 2.0.0
 
 - `chenAr` and `chenTh` are rebuilt with the current ggseg.extra pipeline as
   S7 `ggseg_atlas` objects; `region` now follows the label/region/display
