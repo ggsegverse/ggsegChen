@@ -1,5 +1,9 @@
-# ggsegChen (development version)
+# ggsegChen 1.0.3
 
+- `chenAr` and `chenTh` are rebuilt with the current ggseg.extra pipeline as
+  S7 `ggseg_atlas` objects; `region` now follows the label/region/display
+  contract and `display` keeps the source spelling. Requires ggseg.formats
+  >= 0.0.4.9073.
 - Both parcellations are built from source again. `data-raw/create_annots.R`
   looped over thickness only, and both types wrote to the same
   `{hemi}.gclust.annot`, so area could not be produced.

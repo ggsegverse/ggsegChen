@@ -1,6 +1,6 @@
 Package: ggsegChen
 Title: Chen datasets for the ggseg-plotting tool
-Version: 1.0.2
+Version: 1.0.3
 Authors@R: c(person("Athanasia Mo", "Mowinckel", 
                     email = "a.m.mowinckel@psykologi.uio.no", 
                     role = c("aut", "cre"),
@@ -17,7 +17,7 @@ RoxygenNote: 7.1.1
 Depends:
     R (>= 3.5)
 Imports:
-    ggseg.formats
+    ggseg.formats (>= 0.0.4.9073)
 LazyData: true
 Suggests:
     ggseg,
