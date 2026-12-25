@@ -1,6 +1,6 @@
 Package: ggsegChen
 Title: Chen datasets for the ggseg-plotting tool
-Version: 1.0.2
+Version: 2.0.0
 Authors@R: c(person("Athanasia Mo", "Mowinckel", 
                     email = "a.m.mowinckel@psykologi.uio.no", 
                     role = c("aut", "cre"),
@@ -17,11 +17,11 @@ RoxygenNote: 7.1.1
 Depends:
     R (>= 3.5)
 Imports:
-    ggseg.formats
+    ggseg.formats (>= 0.0.4.9073)
 LazyData: true
 Suggests:
-    ggseg,
-    ggseg3d,
+    ggseg (>= 2.2.1.9042),
+    ggseg3d (>= 2.1.2.9038),
     ggplot2,
     tidyr,
     knitr,
@@ -32,7 +32,8 @@ Suggests:
     devtools
 Remotes:
     ggsegverse/ggseg,
-    ggsegverse/ggseg.formats
+    ggsegverse/ggseg.formats,
+    ggsegverse/ggseg3d
 Config/testthat/edition: 3
 VignetteBuilder: knitr
 URL: https://github.com/LCBC-UiO/ggsegChen
