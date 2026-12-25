@@ -17,7 +17,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">ggsegChen</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.0.2</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">2.0.0</span>
       </span>
     </div>
 
@@ -47,6 +47,16 @@
       <small>Source: <a href="https://github.com/LCBC-UiO/ggsegChen/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="page-header" data-toc-text="2.0.0" id="ggsegchen-200">ggsegChen 2.0.0<a class="anchor" aria-label="anchor" href="#ggsegchen-200"></a></h2>
+<ul><li>
+<code>chenAr</code> and <code>chenTh</code> are rebuilt with the current ggseg.extra pipeline as S7 <code>ggseg_atlas</code> objects; <code>region</code> now follows the label/region/display contract and <code>display</code> keeps the source spelling. The geometry is also polished (simplified and smoothed), which makes the package markedly smaller. Requires ggseg.formats &gt;= 0.0.4.9073.</li>
+<li>Both parcellations are built from source again. <code>data-raw/create_annots.R</code> looped over thickness only, and both types wrote to the same <code>{hemi}.gclust.annot</code>, so area could not be produced.</li>
+<li>Corrected the area parcellation’s cluster-to-region mapping. <code>cluster12</code> named occipital, already claimed by <code>cluster3</code>, and <code>cluster13</code> named an id absent from the colour table, leaving dorsolateral prefrontal and pars opercularis,subcentral unassigned.</li>
+<li>
+<code>create_annots.R</code> now validates the mapping against the colour table instead of producing a silently truncated colortable.</li>
+<li>Both atlases carry <code>display</code> and are projected to four views.</li>
+</ul></div>
     <div class="section level2">
 <h2 class="page-header" data-toc-text="1.0.2" id="ggsegchen-102">ggsegChen 1.0.2<a class="anchor" aria-label="anchor" href="#ggsegchen-102"></a></h2>
 <ul><li>Atlas 2D geometry migrated to the sf-optional <code>brain_polygons</code> format (<code>ggseg.formats</code> 0.0.3). The atlases now render without <code>sf</code> and its GDAL/GEOS/PROJ system libraries, enabling wasm and air-gapped installs. Plots are unchanged.</li>
