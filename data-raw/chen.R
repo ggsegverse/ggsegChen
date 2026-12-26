@@ -43,11 +43,13 @@ chenTh <- chenTh |> # nolint: object_name_linter.
   mutate(
     long = ifelse(
       hemi == "right" & side == "lateral",
-      long + diff, long
+      long + diff,
+      long
     ),
     long = ifelse(
       hemi == "right" & side == "medial",
-      long - diff, long
+      long - diff,
+      long
     )
   )
 
@@ -55,11 +57,11 @@ chenTh <- as_ggseg_atlas(chenTh) # nolint: object_name_linter.
 chenTh <- as_brain_atlas(chenTh) # nolint: object_name_linter.
 chenTh$palette <- brain_pals$chenTh # nolint: object_name_linter.
 usethis::use_data(
-  chenTh, internal = FALSE,
-  overwrite = TRUE, compress = "xz"
+  chenTh,
+  internal = FALSE,
+  overwrite = TRUE,
+  compress = "xz"
 )
-
-
 
 
 load("data-raw/geobrain_ChenArea.Rda")
@@ -71,7 +73,9 @@ chenAr <- geobrain_ChenArea |> # nolint: object_name_linter.
       hemi == "rh" ~ "right"
     ),
     side = ifelse(
-      id %in% c(1:20, 2000:2020), "lateral", "medial"
+      id %in% c(1:20, 2000:2020),
+      "lateral",
+      "medial"
     ),
     aparc = ifelse(grepl("wall", aparc), NA, aparc),
     atlas = "chenAr"
@@ -105,11 +109,13 @@ chenAr <- chenAr |> # nolint: object_name_linter.
   mutate(
     long = ifelse(
       hemi == "right" & side == "lateral",
-      long + diff, long
+      long + diff,
+      long
     ),
     long = ifelse(
       hemi == "right" & side == "medial",
-      long - diff, long
+      long - diff,
+      long
     )
   )
 
@@ -117,10 +123,11 @@ chenAr <- as_ggseg_atlas(chenAr) # nolint: object_name_linter.
 chenAr <- as_brain_atlas(chenAr) # nolint: object_name_linter.
 chenAr$palette <- brain_pals$chenAr # nolint: object_name_linter.
 usethis::use_data(
-  chenAr, internal = FALSE,
-  overwrite = TRUE, compress = "xz"
+  chenAr,
+  internal = FALSE,
+  overwrite = TRUE,
+  compress = "xz"
 )
-
 
 
 ### 3d atlases ####
@@ -128,10 +135,13 @@ usethis::use_data(
 folder <- "data-raw/mesh3d/chen_area/"
 mesh <- lapply(
   list.files(
-    folder, pattern = "ply",
-    full.names = TRUE, recursive = TRUE
+    folder,
+    pattern = "ply",
+    full.names = TRUE,
+    recursive = TRUE
   ),
-  geomorph::read.ply, ShowSpecimen = FALSE
+  geomorph::read.ply,
+  ShowSpecimen = FALSE
 )
 
 annots <- read_csv(
@@ -139,7 +149,8 @@ annots <- read_csv(
 ) |>
   separate(
     filename,
-    into = c(NA, NA, "roi"), sep = "[.]"
+    into = c(NA, NA, "roi"),
+    sep = "[.]"
   ) |>
   select(-cluster) |>
   left_join(
@@ -156,7 +167,8 @@ annots <- read_csv(
         region = gsub("[.]", " ", region),
         region = gsub(
           "motor premotor",
-          "motor-premotor", region
+          "motor-premotor",
+          region
         )
       )
   )
@@ -164,15 +176,19 @@ annots <- read_csv(
 
 ff <- tibble(
   files = list.files(
-    folder, pattern = "ply",
-    full.names = FALSE, recursive = TRUE
+    folder,
+    pattern = "ply",
+    full.names = FALSE,
+    recursive = TRUE
   ),
   atlas = "chenAr_3d"
 ) |>
   filter(!grepl("gclust", files)) |>
   separate(
-    files, sep = "[.]",
-    into = c(NA, NA, "roi"), remove = FALSE
+    files,
+    sep = "[.]",
+    into = c(NA, NA, "roi"),
+    remove = FALSE
   ) |>
   mutate(
     surf = case_when(
@@ -207,20 +223,23 @@ chenAr_3d <- as_ggseg3d_atlas(ff) # nolint: object_name_linter.
 ggseg3d(atlas = chenAr_3d)
 
 usethis::use_data(
-  chenAr_3d, overwrite = TRUE,
-  internal = FALSE, compress = "xz"
+  chenAr_3d,
+  overwrite = TRUE,
+  internal = FALSE,
+  compress = "xz"
 )
-
-
 
 
 folder <- "data-raw/mesh3d/chen_thickness/"
 mesh <- lapply(
   list.files(
-    folder, pattern = "ply",
-    full.names = TRUE, recursive = TRUE
+    folder,
+    pattern = "ply",
+    full.names = TRUE,
+    recursive = TRUE
   ),
-  geomorph::read.ply, ShowSpecimen = FALSE
+  geomorph::read.ply,
+  ShowSpecimen = FALSE
 )
 
 annots <- read_csv(
@@ -228,7 +247,8 @@ annots <- read_csv(
 ) |>
   separate(
     filename,
-    into = c(NA, NA, "roi"), sep = "[.]"
+    into = c(NA, NA, "roi"),
+    sep = "[.]"
   ) |>
   select(-cluster) |>
   left_join(
@@ -245,7 +265,8 @@ annots <- read_csv(
         region = gsub("[.]", " ", region),
         region = gsub(
           "motor premotor ",
-          "motor-premotor-", region
+          "motor-premotor-",
+          region
         )
       )
   )
@@ -253,15 +274,19 @@ annots <- read_csv(
 
 ff <- tibble(
   files = list.files(
-    folder, pattern = "ply",
-    full.names = FALSE, recursive = TRUE
+    folder,
+    pattern = "ply",
+    full.names = FALSE,
+    recursive = TRUE
   ),
   atlas = "chenTh_3d"
 ) |>
   filter(!grepl("gclust", files)) |>
   separate(
-    files, sep = "[.]",
-    into = c(NA, NA, "roi"), remove = FALSE
+    files,
+    sep = "[.]",
+    into = c(NA, NA, "roi"),
+    remove = FALSE
   ) |>
   mutate(
     surf = case_when(
@@ -296,6 +321,8 @@ chenTh_3d <- as_ggseg3d_atlas(ff) # nolint: object_name_linter.
 ggseg3d(atlas = chenTh_3d)
 
 usethis::use_data(
-  chenTh_3d, overwrite = TRUE,
-  internal = FALSE, compress = "xz"
+  chenTh_3d,
+  overwrite = TRUE,
+  internal = FALSE,
+  compress = "xz"
 )

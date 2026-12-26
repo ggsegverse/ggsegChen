@@ -2,4 +2,4 @@
 
 export(chenAr)
 export(chenTh)
-import(ggseg.formats)
+importFrom(ggseg.formats,is_ggseg_atlas)

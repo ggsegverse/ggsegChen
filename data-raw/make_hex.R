@@ -6,18 +6,21 @@ devtools::load_all(".")
 atlas <- chenAr
 pkgname <- "ggsegChen"
 
-p <- ggseg(atlas = atlas,
-           hemi = "left",
-           view = "lateral",
-           show.legend = FALSE,
-           colour = "grey30",
-           size = .2,
-           mapping = aes(fill =  region)) +
+p <- ggseg(
+  atlas = atlas,
+  hemi = "left",
+  view = "lateral",
+  show.legend = FALSE,
+  colour = "grey30",
+  size = .2,
+  mapping = aes(fill = region)
+) +
   scale_fill_brain2(palette = atlas$palette) +
   theme_void() +
   theme_transparent()
 
-sticker(p,
+sticker(
+  p,
   package = pkgname,
   filename = "man/figures/logo.svg",
   s_y = 1.2,
@@ -32,7 +35,8 @@ sticker(p,
   h_color = "grey30"
 )
 
-sticker(p,
+sticker(
+  p,
   package = pkgname,
   filename = "man/figures/logo.png",
   s_y = 1.2,
