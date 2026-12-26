@@ -23,11 +23,11 @@ Chen C-H, et al. (2013).
   \doi{10.1073/pnas.1308091110}
 }
 \seealso{
-Other ggseg_atlases: 
-\code{\link{chenAr}()}
+Other ggseg_atlases:
+\code{\link[=chenAr]{chenAr()}}
 
-Other cortical_atlases: 
-\code{\link{chenAr}()}
+Other cortical_atlases:
+\code{\link[=chenAr]{chenAr()}}
 }
 \concept{cortical_atlases}
 \concept{ggseg_atlases}

@@ -1,5 +1,5 @@
 Package: ggsegChen
-Title: Chen datasets for the ggseg-plotting tool
+Title: Chen datasets for the 'ggseg' plotting tool
 Version: 2.0.0
 Authors@R: c(person("Athanasia Mo", "Mowinckel", 
                     email = "a.m.mowinckel@psykologi.uio.no", 
@@ -9,11 +9,10 @@ Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "d.v.pineiro@psykologi.uio.no", 
                     role = c("aut"),
                     comment = c(ORCID = "0000-0001-9997-9156")))
-Description: This is a support package for the ggseg, and ggseg3d packages.
+Description: This is a support package for the 'ggseg', and 'ggseg3d' packages.
     It contains the Chen atlases to plot using functions from those two packages.
 License: MIT + file LICENSE
 Encoding: UTF-8
-RoxygenNote: 7.1.1
 Depends:
     R (>= 3.5)
 Imports:
@@ -38,3 +37,4 @@ Config/testthat/edition: 3
 VignetteBuilder: knitr
 URL: https://github.com/LCBC-UiO/ggsegChen
 BugReports: https://github.com/LCBC-UiO/ggsegChen/issues
+Config/roxygen2/version: 8.1.1
