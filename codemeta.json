@@ -4,8 +4,9 @@
   "identifier": "ggsegChen",
   "description": "This is a support package for the 'ggseg', and 'ggseg3d' packages. It contains the Chen atlases to plot using functions from those two packages.",
   "name": "ggsegChen: Chen datasets for the 'ggseg' plotting tool",
-  "codeRepository": "https://github.com/LCBC-UiO/ggsegChen",
-  "issueTracker": "https://github.com/LCBC-UiO/ggsegChen/issues",
+  "relatedLink": "https://ggsegverse.github.io/ggsegChen/",
+  "codeRepository": "https://github.com/ggsegverse/ggsegChen",
+  "issueTracker": "https://github.com/ggsegverse/ggsegChen/issues",
   "license": "https://spdx.org/licenses/MIT",
   "version": "2.0.0",
   "programmingLanguage": {
@@ -186,8 +187,8 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "1928.745KB",
-  "releaseNotes": "https://github.com/LCBC-UiO/ggsegChen/blob/main/NEWS.md",
+  "fileSize": "2053.542KB",
+  "releaseNotes": "https://github.com/ggsegverse/ggsegChen/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegChen/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegChen/actions/workflows/R-CMD-check.yaml"
 }
