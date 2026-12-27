@@ -2,7 +2,7 @@ pandoc: 3.8.3
 pkgdown: 2.2.1
 pkgdown_sha: ~
 articles: {}
-last_built: 2026-12-27T10:26Z
+last_built: 2026-12-27T17:27Z
 urls:
-  reference: https://lcbc-uio.github.io/ggsegChen/reference
-  article: https://lcbc-uio.github.io/ggsegChen/articles
+  reference: https://ggsegverse.github.io/ggsegChen/reference
+  article: https://ggsegverse.github.io/ggsegChen/articles

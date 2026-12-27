@@ -1,0 +1,26 @@
+# Authors and Citation
+
+## Authors
+
+- **Athanasia Mo Mowinckel**. Author, maintainer.
+  [](https://orcid.org/0000-0002-5756-0223)
+
+- **Didac Vidal-Piñeiro**. Author.
+  [](https://orcid.org/0000-0001-9997-9156)
+
+## Citation
+
+Source:
+[`DESCRIPTION`](https://github.com/ggsegverse/ggsegChen/blob/main/DESCRIPTION)
+
+Mowinckel A, Vidal-Piñeiro D (2026). *ggsegChen: Chen datasets for the
+'ggseg' plotting tool*. R package version 2.0.0,
+<https://ggsegverse.github.io/ggsegChen/>.
+
+    @Manual{,
+      title = {ggsegChen: Chen datasets for the 'ggseg' plotting tool},
+      author = {Athanasia Mo Mowinckel and Didac Vidal-Piñeiro},
+      year = {2026},
+      note = {R package version 2.0.0},
+      url = {https://ggsegverse.github.io/ggsegChen/},
+    }
