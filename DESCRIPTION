@@ -35,6 +35,7 @@ Remotes:
     ggsegverse/ggseg3d
 Config/testthat/edition: 3
 VignetteBuilder: knitr
-URL: https://github.com/LCBC-UiO/ggsegChen
-BugReports: https://github.com/LCBC-UiO/ggsegChen/issues
+URL: https://ggsegverse.github.io/ggsegChen/, https://github.com/ggsegverse/ggsegChen
+BugReports: https://github.com/ggsegverse/ggsegChen/issues
 Config/roxygen2/version: 8.1.1
+Config/Needs/website: ggsegverse/ggseg.docs
