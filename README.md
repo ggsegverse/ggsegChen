@@ -42,6 +42,7 @@ pak::pak("ggsegverse/ggsegChen")
 
 ``` r
 library(ggseg)
+library(ggseg.formats)
 library(ggsegChen)
 
 plot(chenAr())
